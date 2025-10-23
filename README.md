@@ -153,7 +153,7 @@ Press the **🔊 button** to activate listening mode. Speak naturally — Lumi w
 
 ## 👤 Author
 
-**Developed by:** Dhanush P
+**Developed by:** Dhanush P   
 **Project Name:** Lumi – AI Chatbot (Intent Matching + Speech + GUI)
 
 ---
